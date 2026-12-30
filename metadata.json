@@ -1,0 +1,6 @@
+{
+  "name": "Kaveri Grocery Mart",
+  "description": "Premium Indian Grocery Store online product catalogue and digital storefront demo featuring 16 categories, 48 sample essentials, WhatsApp enquiries, store info, and an interactive admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

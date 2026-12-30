@@ -1,0 +1,43 @@
+import type { StoreConfig } from '../types/store';
+
+export const INITIAL_STORE_CONFIG: StoreConfig = {
+  storeName: 'Kaveri Grocery Mart',
+  shortName: 'Kaveri Mart',
+  logoUrl: '',
+  tagline: 'Your neighbourhood grocery store for everyday essentials, trusted brands, and personal counter service.',
+  heroHeadline: 'Your Everyday Essentials, All in One Place.',
+  heroSubheadline: 'Discover everyday grocery essentials, trusted brands and quality products at your neighbourhood store.',
+  announcementText: 'Demo Storefront · In-store catalogue & WhatsApp enquiries · Open daily 7:30 AM – 9:30 PM',
+  showAnnouncement: true,
+  aboutHeading: 'A dependable neighbourhood store built around everyday households',
+  aboutBody:
+    'Kaveri Grocery Mart is a fictional demonstration platform designed to show how a traditional Indian physical grocery shop can offer a calm, modern online discovery experience. Customers can browse 18 everyday aisles, check indicative demo prices and stock status, discover trusted brands, and send a quick WhatsApp enquiry or call before stepping into the store.',
+  establishedYear: '1998',
+  ownerName: 'Rameshwar Kulkarni (Demo)',
+  gstin: '29ABCDE1234F1Z5 (Demo Placeholder)',
+  fssaiNumber: '11223344556677 (Demo Placeholder)',
+  whatsappHours: '7:30 AM – 9:30 PM (Replies usually within 15 min)',
+  catalogueShareUrl: '',
+  defaultLowStockThreshold: 8,
+  addressLine1: 'Shop No. 14, Ground Floor, Demo Retail Plaza',
+  addressLine2: 'Main Market Junction, Sample Road (Editable Placeholder)',
+  cityStatePin: 'Bengaluru, Karnataka – 560038',
+  phoneDisplay: '+91 98000 00000',
+  phoneRaw: '+919800000000',
+  whatsappNumber: '919800000000',
+  email: 'hello@kaverimart-demo.example',
+  mapEmbedLabel: 'Kaveri Grocery Mart — Demo Store Location',
+  mapDirectionsUrl: 'https://www.google.com/maps/search/?api=1&query=Bengaluru+Karnataka+560038',
+  mapCoordinatesHint: 'Replace this placeholder with your verified Google Maps embed URL in production.',
+  openingHours: [
+    { days: 'Monday – Friday', hours: '7:30 AM – 9:30 PM' },
+    { days: 'Saturday', hours: '7:30 AM – 10:00 PM' },
+    { days: 'Sunday', hours: '8:00 AM – 9:00 PM' },
+  ],
+  socialLinks: {
+    instagram: 'https://instagram.com',
+    facebook: 'https://facebook.com',
+    youtube: 'https://youtube.com',
+  },
+  isDemoPlaceholder: true,
+};
